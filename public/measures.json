@@ -1,0 +1,247 @@
+[
+  {
+    "id": "Overall",
+    "label": "Overall Ranking",
+    "category": "overall",
+    "unit": "Composite score",
+    "higherIsBetter": true
+  },
+  {
+    "id": "Health Outcomes",
+    "label": "Health Outcomes",
+    "category": "outcomes",
+    "unit": "Composite score",
+    "higherIsBetter": true
+  },
+  {
+    "id": "Behaviors",
+    "label": "Behaviors",
+    "category": "behaviors",
+    "unit": "Composite score",
+    "higherIsBetter": true
+  },
+  {
+    "id": "Clinical Care",
+    "label": "Clinical Care",
+    "category": "clinical",
+    "unit": "Composite score",
+    "higherIsBetter": true
+  },
+  {
+    "id": "Social and Economic Factors",
+    "label": "Social & Economic",
+    "category": "social",
+    "unit": "Composite score",
+    "higherIsBetter": true
+  },
+  {
+    "id": "Physical Environment",
+    "label": "Physical Environment",
+    "category": "environment",
+    "unit": "Composite score",
+    "higherIsBetter": true
+  },
+  {
+    "id": "Premature Death",
+    "label": "Premature Death",
+    "category": "outcomes",
+    "unit": "Years lost per 100k",
+    "higherIsBetter": false
+  },
+  {
+    "id": "Diabetes",
+    "label": "Diabetes",
+    "category": "outcomes",
+    "unit": "% of adults",
+    "higherIsBetter": false
+  },
+  {
+    "id": "Obesity",
+    "label": "Obesity",
+    "category": "behaviors",
+    "unit": "% of adults",
+    "higherIsBetter": false
+  },
+  {
+    "id": "Frequent Mental Distress",
+    "label": "Mental Distress",
+    "category": "outcomes",
+    "unit": "% of adults",
+    "higherIsBetter": false
+  },
+  {
+    "id": "Drug Deaths",
+    "label": "Drug Deaths",
+    "category": "outcomes",
+    "unit": "Deaths per 100k",
+    "higherIsBetter": false
+  },
+  {
+    "id": "Firearm Deaths",
+    "label": "Firearm Deaths",
+    "category": "outcomes",
+    "unit": "Deaths per 100k",
+    "higherIsBetter": false
+  },
+  {
+    "id": "Suicide",
+    "label": "Suicide",
+    "category": "outcomes",
+    "unit": "Deaths per 100k",
+    "higherIsBetter": false
+  },
+  {
+    "id": "Low Birth Weight",
+    "label": "Low Birth Weight",
+    "category": "outcomes",
+    "unit": "% of live births",
+    "higherIsBetter": false
+  },
+  {
+    "id": "Smoking",
+    "label": "Smoking",
+    "category": "behaviors",
+    "unit": "% of adults",
+    "higherIsBetter": false
+  },
+  {
+    "id": "Excessive Drinking",
+    "label": "Excessive Drinking",
+    "category": "behaviors",
+    "unit": "% of adults",
+    "higherIsBetter": false
+  },
+  {
+    "id": "Physical Inactivity",
+    "label": "Physical Inactivity",
+    "category": "behaviors",
+    "unit": "% of adults",
+    "higherIsBetter": false
+  },
+  {
+    "id": "Insufficient Sleep",
+    "label": "Insufficient Sleep",
+    "category": "behaviors",
+    "unit": "% of adults",
+    "higherIsBetter": false
+  },
+  {
+    "id": "Uninsured",
+    "label": "Uninsured",
+    "category": "clinical",
+    "unit": "% of population",
+    "higherIsBetter": false
+  },
+  {
+    "id": "Primary Care Providers",
+    "label": "Primary Care Providers",
+    "category": "clinical",
+    "unit": "Providers per 100k",
+    "higherIsBetter": true
+  },
+  {
+    "id": "Mental Health Providers",
+    "label": "Mental Health Providers",
+    "category": "clinical",
+    "unit": "Providers per 100k",
+    "higherIsBetter": true
+  },
+  {
+    "id": "Dental Visit",
+    "label": "Dental Visit",
+    "category": "clinical",
+    "unit": "% of adults",
+    "higherIsBetter": true
+  },
+  {
+    "id": "Preventable Hospitalizations",
+    "label": "Preventable Hospital.",
+    "category": "clinical",
+    "unit": "Discharges per 100k",
+    "higherIsBetter": false
+  },
+  {
+    "id": "Poverty",
+    "label": "Poverty",
+    "category": "social",
+    "unit": "% of population",
+    "higherIsBetter": false
+  },
+  {
+    "id": "High School Completion",
+    "label": "High School Completion",
+    "category": "social",
+    "unit": "% of adults",
+    "higherIsBetter": true
+  },
+  {
+    "id": "Food Insecurity",
+    "label": "Food Insecurity",
+    "category": "social",
+    "unit": "% of population",
+    "higherIsBetter": false
+  },
+  {
+    "id": "Unemployment",
+    "label": "Unemployment",
+    "category": "social",
+    "unit": "% of workforce",
+    "higherIsBetter": false
+  },
+  {
+    "id": "Income Inequality",
+    "label": "Income Inequality",
+    "category": "social",
+    "unit": "Ratio",
+    "higherIsBetter": false
+  },
+  {
+    "id": "Volunteerism",
+    "label": "Volunteerism",
+    "category": "social",
+    "unit": "% volunteering",
+    "higherIsBetter": true
+  },
+  {
+    "id": "Homeownership",
+    "label": "Homeownership",
+    "category": "social",
+    "unit": "% of households",
+    "higherIsBetter": true
+  },
+  {
+    "id": "Air Pollution",
+    "label": "Air Pollution",
+    "category": "environment",
+    "unit": "\u03bcg/m\u00b3 fine particles",
+    "higherIsBetter": false
+  },
+  {
+    "id": "Drinking Water Violations",
+    "label": "Drinking Water",
+    "category": "environment",
+    "unit": "Violations per system",
+    "higherIsBetter": false
+  },
+  {
+    "id": "Housing Cost Burden",
+    "label": "Housing Cost Burden",
+    "category": "environment",
+    "unit": "% of households",
+    "higherIsBetter": false
+  },
+  {
+    "id": "Severe Housing Problems",
+    "label": "Severe Housing Problems",
+    "category": "environment",
+    "unit": "% of households",
+    "higherIsBetter": false
+  },
+  {
+    "id": "Homelessness",
+    "label": "Homelessness",
+    "category": "environment",
+    "unit": "Per 10k population",
+    "higherIsBetter": false
+  }
+]

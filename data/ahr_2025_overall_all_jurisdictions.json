@@ -1,0 +1,461 @@
+[
+  {
+    "state": "NH",
+    "value": 0.99,
+    "score": 0.99,
+    "rank": 1,
+    "lowerCI": null,
+    "upperCI": null,
+    "dataYear": "2025"
+  },
+  {
+    "state": "MA",
+    "value": 0.914,
+    "score": 0.914,
+    "rank": 2,
+    "lowerCI": null,
+    "upperCI": null,
+    "dataYear": "2025"
+  },
+  {
+    "state": "VT",
+    "value": 0.906,
+    "score": 0.906,
+    "rank": 3,
+    "lowerCI": null,
+    "upperCI": null,
+    "dataYear": "2025"
+  },
+  {
+    "state": "CT",
+    "value": 0.676,
+    "score": 0.676,
+    "rank": 4,
+    "lowerCI": null,
+    "upperCI": null,
+    "dataYear": "2025"
+  },
+  {
+    "state": "UT",
+    "value": 0.638,
+    "score": 0.638,
+    "rank": 5,
+    "lowerCI": null,
+    "upperCI": null,
+    "dataYear": "2025"
+  },
+  {
+    "state": "MN",
+    "value": 0.625,
+    "score": 0.625,
+    "rank": 6,
+    "lowerCI": null,
+    "upperCI": null,
+    "dataYear": "2025"
+  },
+  {
+    "state": "WA",
+    "value": 0.606,
+    "score": 0.606,
+    "rank": 7,
+    "lowerCI": null,
+    "upperCI": null,
+    "dataYear": "2025"
+  },
+  {
+    "state": "MD",
+    "value": 0.592,
+    "score": 0.592,
+    "rank": 8,
+    "lowerCI": null,
+    "upperCI": null,
+    "dataYear": "2025"
+  },
+  {
+    "state": "HI",
+    "value": 0.538,
+    "score": 0.538,
+    "rank": 9,
+    "lowerCI": null,
+    "upperCI": null,
+    "dataYear": "2025"
+  },
+  {
+    "state": "RI",
+    "value": 0.514,
+    "score": 0.514,
+    "rank": 10,
+    "lowerCI": null,
+    "upperCI": null,
+    "dataYear": "2025"
+  },
+  {
+    "state": "NJ",
+    "value": 0.513,
+    "score": 0.513,
+    "rank": 11,
+    "lowerCI": null,
+    "upperCI": null,
+    "dataYear": "2025"
+  },
+  {
+    "state": "CO",
+    "value": 0.511,
+    "score": 0.511,
+    "rank": 12,
+    "lowerCI": null,
+    "upperCI": null,
+    "dataYear": "2025"
+  },
+  {
+    "state": "ME",
+    "value": 0.467,
+    "score": 0.467,
+    "rank": 13,
+    "lowerCI": null,
+    "upperCI": null,
+    "dataYear": "2025"
+  },
+  {
+    "state": "VA",
+    "value": 0.397,
+    "score": 0.397,
+    "rank": 14,
+    "lowerCI": null,
+    "upperCI": null,
+    "dataYear": "2025"
+  },
+  {
+    "state": "ND",
+    "value": 0.373,
+    "score": 0.373,
+    "rank": 15,
+    "lowerCI": null,
+    "upperCI": null,
+    "dataYear": "2025"
+  },
+  {
+    "state": "ID",
+    "value": 0.264,
+    "score": 0.264,
+    "rank": 16,
+    "lowerCI": null,
+    "upperCI": null,
+    "dataYear": "2025"
+  },
+  {
+    "state": "IA",
+    "value": 0.238,
+    "score": 0.238,
+    "rank": 17,
+    "lowerCI": null,
+    "upperCI": null,
+    "dataYear": "2025"
+  },
+  {
+    "state": "DE",
+    "value": 0.233,
+    "score": 0.233,
+    "rank": 18,
+    "lowerCI": null,
+    "upperCI": null,
+    "dataYear": "2025"
+  },
+  {
+    "state": "OR",
+    "value": 0.212,
+    "score": 0.212,
+    "rank": 19,
+    "lowerCI": null,
+    "upperCI": null,
+    "dataYear": "2025"
+  },
+  {
+    "state": "NE",
+    "value": 0.197,
+    "score": 0.197,
+    "rank": 20,
+    "lowerCI": null,
+    "upperCI": null,
+    "dataYear": "2025"
+  },
+  {
+    "state": "WI",
+    "value": 0.16,
+    "score": 0.16,
+    "rank": 21,
+    "lowerCI": null,
+    "upperCI": null,
+    "dataYear": "2025"
+  },
+  {
+    "state": "NC",
+    "value": 0.125,
+    "score": 0.125,
+    "rank": 22,
+    "lowerCI": null,
+    "upperCI": null,
+    "dataYear": "2025"
+  },
+  {
+    "state": "SD",
+    "value": 0.123,
+    "score": 0.123,
+    "rank": 23,
+    "lowerCI": null,
+    "upperCI": null,
+    "dataYear": "2025"
+  },
+  {
+    "state": "CA",
+    "value": 0.097,
+    "score": 0.097,
+    "rank": 24,
+    "lowerCI": null,
+    "upperCI": null,
+    "dataYear": "2025"
+  },
+  {
+    "state": "NY",
+    "value": 0.094,
+    "score": 0.094,
+    "rank": 25,
+    "lowerCI": null,
+    "upperCI": null,
+    "dataYear": "2025"
+  },
+  {
+    "state": "PA",
+    "value": 0.067,
+    "score": 0.067,
+    "rank": 26,
+    "lowerCI": null,
+    "upperCI": null,
+    "dataYear": "2025"
+  },
+  {
+    "state": "KS",
+    "value": 0.031,
+    "score": 0.031,
+    "rank": 27,
+    "lowerCI": null,
+    "upperCI": null,
+    "dataYear": "2025"
+  },
+  {
+    "state": "IL",
+    "value": -0.034,
+    "score": -0.034,
+    "rank": 28,
+    "lowerCI": null,
+    "upperCI": null,
+    "dataYear": "2025"
+  },
+  {
+    "state": "WY",
+    "value": -0.039,
+    "score": -0.039,
+    "rank": 29,
+    "lowerCI": null,
+    "upperCI": null,
+    "dataYear": "2025"
+  },
+  {
+    "state": "FL",
+    "value": -0.051,
+    "score": -0.051,
+    "rank": 30,
+    "lowerCI": null,
+    "upperCI": null,
+    "dataYear": "2025"
+  },
+  {
+    "state": "MT",
+    "value": -0.054,
+    "score": -0.054,
+    "rank": 31,
+    "lowerCI": null,
+    "upperCI": null,
+    "dataYear": "2025"
+  },
+  {
+    "state": "AZ",
+    "value": -0.057,
+    "score": -0.057,
+    "rank": 32,
+    "lowerCI": null,
+    "upperCI": null,
+    "dataYear": "2025"
+  },
+  {
+    "state": "MI",
+    "value": -0.083,
+    "score": -0.083,
+    "rank": 33,
+    "lowerCI": null,
+    "upperCI": null,
+    "dataYear": "2025"
+  },
+  {
+    "state": "OH",
+    "value": -0.111,
+    "score": -0.111,
+    "rank": 34,
+    "lowerCI": null,
+    "upperCI": null,
+    "dataYear": "2025"
+  },
+  {
+    "state": "AK",
+    "value": -0.132,
+    "score": -0.132,
+    "rank": 35,
+    "lowerCI": null,
+    "upperCI": null,
+    "dataYear": "2025"
+  },
+  {
+    "state": "SC",
+    "value": -0.182,
+    "score": -0.182,
+    "rank": 36,
+    "lowerCI": null,
+    "upperCI": null,
+    "dataYear": "2025"
+  },
+  {
+    "state": "IN",
+    "value": -0.212,
+    "score": -0.212,
+    "rank": 37,
+    "lowerCI": null,
+    "upperCI": null,
+    "dataYear": "2025"
+  },
+  {
+    "state": "GA",
+    "value": -0.271,
+    "score": -0.271,
+    "rank": 38,
+    "lowerCI": null,
+    "upperCI": null,
+    "dataYear": "2025"
+  },
+  {
+    "state": "MO",
+    "value": -0.288,
+    "score": -0.288,
+    "rank": 39,
+    "lowerCI": null,
+    "upperCI": null,
+    "dataYear": "2025"
+  },
+  {
+    "state": "TX",
+    "value": -0.321,
+    "score": -0.321,
+    "rank": 40,
+    "lowerCI": null,
+    "upperCI": null,
+    "dataYear": "2025"
+  },
+  {
+    "state": "NM",
+    "value": -0.365,
+    "score": -0.365,
+    "rank": 41,
+    "lowerCI": null,
+    "upperCI": null,
+    "dataYear": "2025"
+  },
+  {
+    "state": "NV",
+    "value": -0.396,
+    "score": -0.396,
+    "rank": 42,
+    "lowerCI": null,
+    "upperCI": null,
+    "dataYear": "2025"
+  },
+  {
+    "state": "KY",
+    "value": -0.495,
+    "score": -0.495,
+    "rank": 43,
+    "lowerCI": null,
+    "upperCI": null,
+    "dataYear": "2025"
+  },
+  {
+    "state": "TN",
+    "value": -0.552,
+    "score": -0.552,
+    "rank": 44,
+    "lowerCI": null,
+    "upperCI": null,
+    "dataYear": "2025"
+  },
+  {
+    "state": "OK",
+    "value": -0.619,
+    "score": -0.619,
+    "rank": 45,
+    "lowerCI": null,
+    "upperCI": null,
+    "dataYear": "2025"
+  },
+  {
+    "state": "WV",
+    "value": -0.725,
+    "score": -0.725,
+    "rank": 46,
+    "lowerCI": null,
+    "upperCI": null,
+    "dataYear": "2025"
+  },
+  {
+    "state": "AL",
+    "value": -0.751,
+    "score": -0.751,
+    "rank": 47,
+    "lowerCI": null,
+    "upperCI": null,
+    "dataYear": "2025"
+  },
+  {
+    "state": "MS",
+    "value": -0.769,
+    "score": -0.769,
+    "rank": 48,
+    "lowerCI": null,
+    "upperCI": null,
+    "dataYear": "2025"
+  },
+  {
+    "state": "AR",
+    "value": -0.828,
+    "score": -0.828,
+    "rank": 49,
+    "lowerCI": null,
+    "upperCI": null,
+    "dataYear": "2025"
+  },
+  {
+    "state": "LA",
+    "value": -0.942,
+    "score": -0.942,
+    "rank": 50,
+    "lowerCI": null,
+    "upperCI": null,
+    "dataYear": "2025"
+  },
+  {
+    "state": "DC",
+    "value": null,
+    "score": null,
+    "rank": null,
+    "lowerCI": null,
+    "upperCI": null,
+    "dataYear": "2025"
+  }
+]
